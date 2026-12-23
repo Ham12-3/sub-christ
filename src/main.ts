@@ -3,6 +3,7 @@ import { distanceAt, STEP } from './core/config.ts';
 import { Run } from './core/run.ts';
 import { Rig } from './camera/rig.ts';
 import { createView } from './render/scene.ts';
+import { gatherShaders } from './render/prepare.ts';
 import type { Stage } from './stages/stage.ts';
 import { Hud } from './ui/hud.ts';
 import { OUTSIDE, Sound } from './audio/sound.ts';
@@ -25,6 +26,9 @@ async function main() {
 
   const load = STAGES[q.stage]; if (!load) throw new Error(`Stage ${q.stage} is not built yet. Try: ${Object.keys(STAGES).join(', ')}`);
   const [build, view] = await Promise.all([load(), createView(host, q.quality, q.webgl, q.tone, !new URLSearchParams(location.search).has('plain'))]), { scene, renderer } = view;
+  performance.mark('code');
+  // the first third of the bar is the download, measured by what has arrived
+  const size0 = { high: 21e6, medium: 15e6, low: 11.7e6 }[q.quality], arrived = new PerformanceObserver(() => hud.loading(0.35 * Math.min(1, performance.getEntriesByType('resource').reduce((n, e) => n + (e as PerformanceResourceTiming).encodedBodySize, 0) / size0))); arrived.observe({ type: 'resource', buffered: true });
   const stage = await build({ q, view, rig }), { track, layout, data } = stage, [CLOCK_START, CLOCK_END] = stage.clock, buildCourse = stage.course, START_S = layout.start, FINISH_S = layout.finish;
 
   const shot = !q.shot ? undefined : /^at-?\d+$/.test(q.shot) ? { s: Number(q.shot.slice(2)), see: [] } : stage.shots[q.shot]; // at1234 looks from any distance along the track
@@ -60,12 +64,18 @@ async function main() {
     stage.update(run, course, dt, time); rig.update(track, run, dt, shot && { ...shot.look, ...(rig.camera.aspect < 1 ? shot.phone : {}) }); stage.light(run, dt, rig.camera); view.render(rig.camera);
   };
 
+  performance.mark('built');
   // prepare every material before play: anything new later would freeze a frame
-  reset(); rig.update(track, run, 1); view.setClock(CLOCK_START); view.follow(rig.camera.position.x, 0, rig.camera.position.z); stage.warm(run.s, () => view.render(rig.camera));
-  // then let the graphics card finish that work, or the first second of play stalls
-  const gpu = (renderer.backend as unknown as { device?: { queue: { onSubmittedWorkDone(): Promise<void> } } }).device;
-  if (!shot) { for (let s = START_S + 100; s < FINISH_S; s += 100) { run.s = s; draw(1 / 60, 0); await gpu?.queue.onSubmittedWorkDone(); await new Promise(requestAnimationFrame); } reset(); rig.update(track, run, 1); } // visit the places that need something new
-  for (let i = 0; i < 3; i++) { draw(1 / 60, 0); await gpu?.queue.onSubmittedWorkDone(); await new Promise(requestAnimationFrame); }
+  const gpu = (renderer.backend as unknown as { device?: { queue: { onSubmittedWorkDone(): Promise<void> } } }).device, next = () => new Promise(requestAnimationFrame);
+  const show = () => { reset(); rig.update(track, run, 1); view.setClock(CLOCK_START); view.follow(rig.camera.position.x, 0, rig.camera.position.z); stage.warm(run.s, () => view.render(rig.camera)); };
+  const visit = async (from: number, each: () => Promise<unknown>) => { if (shot) return; for (let s = START_S + 100; s < FINISH_S; s += 100) { run.s = s; draw(1 / 60, 0); hud.loading(from + 0.1 * ((s - START_S) / (FINISH_S - START_S))); await each(); } reset(); rig.update(track, run, 1); }; // the places that need something new
+  reset(); view.setClock(CLOCK_START); const shaders = gatherShaders(renderer);
+  arrived.disconnect(); hud.loading(0.5, 5); await next(); await next(); show(); // one long piece of work: the bar and the lights keep moving by themselves
+  performance.mark('asked'); await shaders.step(); await visit(0.5, shaders.step); performance.mark('toured');
+  await shaders.finish((done, all) => hud.loading(0.6 + 0.3 * (done / all))); performance.mark('compiled');
+  // then draw it all for real and let the graphics card finish, or the first second of play stalls
+  show(); await gpu?.queue.onSubmittedWorkDone(); await visit(0.9, async () => { await gpu?.queue.onSubmittedWorkDone(); await next(); }); performance.mark('drawn');
+  for (let i = 0; i < 3; i++) { draw(1 / 60, 0); await gpu?.queue.onSubmittedWorkDone(); await next(); }
 
   Object.assign(window, { __GAME__: { get run() { return run; }, get course() { return course; }, get state() { return state; }, rig, track, data, scene, renderer, begin, redraw: () => draw(0, 0), backend: view.backend } });
   if (shot) {
@@ -78,7 +88,7 @@ async function main() {
   }
   if (q.auto) begin();
   else hud.panel(stage.title, stage.intro, 'Run', true);
-  Object.assign(window, { __READY__: true });
+  performance.mark('ready'); Object.assign(window, { __READY__: true });
 
   const frames: { dt: number; cpu: number; s: number }[] = []; Object.assign(window, { __FRAMES__: frames });
   let last = performance.now(), avg = 16.7, shown = 0;

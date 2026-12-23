@@ -352,3 +352,9 @@ Speed: all three lines average 60 fps on High and Medium. On High, London Bridge
 - Different from the real place: the opening beside the north-east steps and the chestnut barrow are invented, and the statue of George IV is left out because it would hide the tree.
 - The fountain is still a solid plume. The square has not been scored since the change: the owner chose on 23 December 2026 to leave the realism scoring aside and put a live version up first.
 - The city data files are gzipped in `public/data`, because hosts often do not compress `.bin`. Reference photos and test pictures are left out of Git.
+
+## Faster loading and Christmas menus (23 December 2026)
+- A first visit spent about 32 seconds compiling 333 shaders one after another. `src/render/prepare.ts` now asks for all of them at once in the background. On the owner's Mac with nothing stored: London Bridge 34 s to about 12 s, Elizabeth line about 7 s, District line about 6 s, plus the download.
+- `node tools/load-time.mjs [url] [query] [mbit]` measures a true first visit: it makes every shader unique, so nothing is already stored.
+- The menus have a fir garland, baubles, fairy lights and a candy-striped progress bar. The garland is drawn by `node tools/garland.mjs`. Only opacity and position are animated, so the lights keep moving while the game is busy. They are hidden during play and still for people who ask for less motion.
+- Live at https://tinsel-line.vercel.app, deployed from `master`.
