@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run typecheck)",
+      "Bash(npm run verify)",
+      "Bash(npm run shots)",
+      "Bash(npm run perf)",
+      "Bash(node tools/fetch-refs.mjs *)"
+    ],
+    "ask": ["Bash(git push *)", "Bash(vercel *)", "Bash(npx vercel *)"],
+    "deny": ["Read(./.env)", "Read(./.env.local)"]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ ! -f package.json ] || npm run -s typecheck --if-present 1>&2 || exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}

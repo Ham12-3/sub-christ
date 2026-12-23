@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Tinsel Line</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/ui/style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="top"><div><strong id="score">0</strong><span id="bells">0 bells</span></div><span id="power" role="status"></span><button id="pause" type="button" aria-label="Pause" hidden>II</button></div>
+    <section id="panel" aria-live="polite">
+      <h1 id="title">The Tinsel Line</h1>
+      <p id="note">Loading London…</p>
+      <button id="go" type="button" hidden>Run</button>
+      <nav id="lines" aria-label="Choose a line" hidden><a href="?stage=2" data-stage="2">Elizabeth line</a><a href="?stage=4" data-stage="4">District line</a><a href="?stage=6" data-stage="6">London Bridge to Charing Cross</a></nav>
+      <p id="keys" hidden>Arrow keys or swipe: left, right, up to jump, down to slide. <button id="sound" type="button">Sound on</button></p>
+      <p id="safety"><strong>This is a game. Never go onto a real railway.</strong> The rails carry electricity and trains cannot stop in time.</p>
+      <p id="credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Heights © Environment Agency copyright and/or database right. <a href="credits.txt">All credits</a></p>
+    </section>
+    <pre id="stats" hidden></pre>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

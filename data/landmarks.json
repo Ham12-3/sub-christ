@@ -1,0 +1,52 @@
+{
+  "note": "WGS84. Set from OpenStreetMap building centres on 2026-12-22: shard, southwark-cathedral, st-pauls, waterloo-east, shell-centre, london-eye, county-hall, parliament, charing-cross. Still approximate: london-bridge-station, cannon-street, hungerford-bridge, 80-strand, trafalgar-square, south-bank-market, and every landmark in stages 1 to 5. Confirm those before building them. For positions in the game use data/geo/. heightM is null where it still has to be looked up.",
+  "landmarks": [
+    { "id": "shard", "name": "The Shard", "stage": 6, "lat": 51.504408, "lon": -0.086438, "heightM": 309.6, "queries": ["The Shard London", "The Shard dusk", "Shard London Bridge station"] },
+    { "id": "london-bridge-station", "name": "London Bridge station", "stage": 6, "lat": 51.5052, "lon": -0.0864, "heightM": null, "queries": ["London Bridge station platforms", "London Bridge station concourse"] },
+    { "id": "southwark-cathedral", "name": "Southwark Cathedral", "stage": 6, "lat": 51.506125, "lon": -0.089580, "heightM": 50, "queries": ["Southwark Cathedral tower", "Southwark Cathedral railway viaduct", "Borough Market railway bridge"] },
+    { "id": "cannon-street", "name": "Cannon Street station", "stage": 6, "lat": 51.5113, "lon": -0.0904, "heightM": null, "queries": ["Cannon Street station towers river", "Cannon Street railway bridge"] },
+    { "id": "st-pauls", "name": "St Paul's Cathedral", "stage": 6, "lat": 51.513774, "lon": -0.098479, "heightM": 111, "queries": ["St Paul's Cathedral from Thames", "St Paul's Cathedral dome"] },
+    { "id": "waterloo-east", "name": "Waterloo East station", "stage": 6, "lat": 51.503650, "lon": -0.111026, "heightM": null, "queries": ["London Waterloo East station platform", "London Waterloo East railway viaduct"] },
+    { "id": "shell-centre", "name": "Shell Centre", "stage": 6, "lat": 51.503780, "lon": -0.116807, "heightM": 107, "queries": ["Shell Centre London", "Shell Tower South Bank", "Shell Centre London Eye"] },
+    { "id": "london-eye", "name": "London Eye", "stage": 6, "lat": 51.503342, "lon": -0.119676, "heightM": 135, "queries": ["London Eye", "London Eye dusk", "London Eye capsule close"] },
+    { "id": "county-hall", "name": "County Hall", "stage": 6, "lat": 51.502020, "lon": -0.118852, "heightM": null, "queries": ["County Hall London Eye South Bank"] },
+    { "id": "hungerford-bridge", "name": "Hungerford Bridge and Golden Jubilee Bridges", "stage": 6, "lat": 51.5062, "lon": -0.1200, "heightM": null, "queries": ["Hungerford Bridge train", "Golden Jubilee Bridges London", "Hungerford Bridge dusk"] },
+    { "id": "parliament", "name": "Palace of Westminster and Elizabeth Tower", "stage": 6, "lat": 51.499317, "lon": -0.124576, "heightM": 96, "queries": ["Palace of Westminster from river", "Elizabeth Tower clock 2023", "Houses of Parliament sunset"] },
+    { "id": "80-strand", "name": "80 Strand (former Shell-Mex House)", "stage": 6, "lat": 51.5098, "lon": -0.1208, "heightM": null, "queries": ["Shell Mex House London", "80 Strand clock"] },
+    { "id": "charing-cross", "name": "Charing Cross station", "stage": 6, "lat": 51.507799, "lon": -0.124152, "heightM": null, "queries": ["Charing Cross station from river", "Embankment Place Charing Cross", "Charing Cross station platforms"] },
+    { "id": "trafalgar-square", "name": "Trafalgar Square and Christmas tree", "stage": 6, "lat": 51.5080, "lon": -0.1281, "heightM": 52, "queries": ["Trafalgar Square Christmas tree", "Trafalgar Square Christmas night"] },
+    { "id": "south-bank-market", "name": "South Bank Winter Market", "stage": 6, "lat": 51.5058, "lon": -0.1170, "heightM": null, "queries": ["South Bank Christmas market London", "Southbank Centre Winter Market"] },
+
+    { "id": "gravesend", "name": "Gravesend station", "stage": 1, "lat": 51.4413, "lon": 0.3666, "heightM": null, "queries": ["Gravesend railway station", "Gravesend river Thames"] },
+    { "id": "qe2-bridge", "name": "Queen Elizabeth II Bridge, Dartford", "stage": 1, "lat": 51.4647, "lon": 0.2587, "heightM": null, "queries": ["Queen Elizabeth II Bridge Dartford"] },
+    { "id": "slade-green-depot", "name": "Slade Green depot", "stage": 1, "lat": 51.4680, "lon": 0.1905, "heightM": null, "queries": ["Slade Green depot train", "Slade Green railway station"] },
+    { "id": "abbey-wood", "name": "Abbey Wood station", "stage": 1, "lat": 51.4910, "lon": 0.1203, "heightM": null, "queries": ["Abbey Wood railway station", "Abbey Wood Elizabeth line"] },
+    { "id": "networker", "name": "Class 465 Networker", "stage": 1, "lat": null, "lon": null, "heightM": null, "queries": ["British Rail Class 465 Southeastern", "Class 465 interior", "Class 376 Southeastern", "Class 707 Southeastern"] },
+
+    { "id": "plumstead-portal", "name": "Plumstead portal", "stage": 2, "lat": 51.4905, "lon": 0.0950, "heightM": null, "queries": ["Plumstead portal Crossrail", "Crossrail tunnel portal"] },
+    { "id": "elizabeth-woolwich", "name": "Woolwich Elizabeth line station", "stage": 2, "lat": 51.4917, "lon": 0.0718, "heightM": null, "queries": ["Woolwich Elizabeth line station platform"] },
+    { "id": "custom-house", "name": "Custom House station", "stage": 2, "lat": 51.5095, "lon": 0.0268, "heightM": null, "queries": ["Custom House station Elizabeth line", "ExCeL London exterior"] },
+    { "id": "elizabeth-canary-wharf", "name": "Canary Wharf Elizabeth line station", "stage": 2, "lat": 51.5061, "lon": -0.0157, "heightM": null, "queries": ["Canary Wharf Elizabeth line station", "Crossrail Place roof garden", "Elizabeth line tunnel"] },
+    { "id": "class-345", "name": "Class 345", "stage": 2, "lat": null, "lon": null, "heightM": null, "queries": ["British Rail Class 345", "Class 345 interior"] },
+
+    { "id": "one-canada-square", "name": "One Canada Square and Canary Wharf towers", "stage": 3, "lat": 51.5050, "lon": -0.0195, "heightM": 235, "queries": ["One Canada Square", "Canary Wharf skyline dusk", "Canary Wharf DLR station"] },
+    { "id": "west-india-quay", "name": "West India Quay", "stage": 3, "lat": 51.5070, "lon": -0.0205, "heightM": null, "queries": ["West India Quay DLR", "West India Quay warehouses"] },
+    { "id": "limehouse-viaduct", "name": "Limehouse viaduct", "stage": 3, "lat": 51.5123, "lon": -0.0396, "heightM": null, "queries": ["Limehouse DLR station", "Limehouse viaduct DLR"] },
+    { "id": "dlr-train", "name": "DLR trains", "stage": 3, "lat": null, "lon": null, "heightM": null, "queries": ["Docklands Light Railway B23 stock", "Docklands Light Railway train viaduct", "DLR Bank station platform"] },
+
+    { "id": "elizabeth-tunnel", "name": "Elizabeth line running tunnel", "stage": 2, "lat": null, "lon": null, "heightM": null, "queries": ["Crossrail Thames Tunnel", "Crossrail tunnel segments", "Crossrail tunnelling Thames tunnel", "Crossrail railway systems tunnel"] },
+    { "id": "elizabeth-portal", "name": "Elizabeth line tunnel mouths", "stage": 2, "lat": 51.4905, "lon": 0.095, "heightM": null, "queries": ["Crossrail Plumstead", "Crossrail portal Royal Oak", "Crossrail North Woolwich portal", "Connaught Tunnel"] },
+    { "id": "abbey-wood-line", "name": "Railway from Abbey Wood to Plumstead", "stage": 2, "lat": 51.4905, "lon": 0.108, "heightM": null, "queries": ["Abbey Wood station platforms Elizabeth line train", "Plumstead station railway", "Abbey Wood railway tracks Crossrail"] },
+    { "id": "subsurface-tunnel", "name": "Cut-and-cover tunnels", "stage": 4, "lat": null, "lon": null, "heightM": null, "queries": ["Temple tube station platform tracks", "Blackfriars tube station platform", "Barbican tube station tunnel", "Farringdon station Circle line tracks", "Aldgate station tracks tunnel", "Sloane Square station platform"] },
+    { "id": "district-tunnel", "name": "District line tunnels and stations", "stage": 4, "lat": 51.5113, "lon": -0.0904, "heightM": null, "queries": ["District line tunnel", "Cannon Street tube station platform", "Temple tube station platform", "Embankment tube station District platform"] },
+    { "id": "westminster-station", "name": "Westminster Underground station", "stage": 4, "lat": 51.5010, "lon": -0.1249, "heightM": null, "queries": ["Westminster tube station escalators", "Westminster station concrete interior"] },
+    { "id": "s7-stock", "name": "S7 stock", "stage": 4, "lat": null, "lon": null, "heightM": null, "queries": ["London Underground S7 Stock", "S Stock interior"] },
+    { "id": "jubilee-canary-wharf", "name": "Canary Wharf Underground station", "stage": 4, "lat": 51.5036, "lon": -0.0187, "heightM": null, "queries": ["Canary Wharf tube station interior", "Jubilee line platform edge doors"] },
+
+    { "id": "victoria-station", "name": "Victoria station", "stage": 5, "lat": 51.4952, "lon": -0.1439, "heightM": null, "queries": ["London Victoria station exterior", "London Victoria station concourse", "Victoria station Christmas"] },
+    { "id": "little-ben", "name": "Little Ben and Victoria Palace Theatre", "stage": 5, "lat": 51.4966, "lon": -0.1432, "heightM": null, "queries": ["Little Ben clock Victoria", "Victoria Palace Theatre"] },
+    { "id": "westminster-cathedral", "name": "Westminster Cathedral", "stage": 5, "lat": 51.4959, "lon": -0.1398, "heightM": 87, "queries": ["Westminster Cathedral exterior", "Westminster Cathedral campanile"] },
+    { "id": "grosvenor-bridge", "name": "Grosvenor Bridge", "stage": 5, "lat": 51.4848, "lon": -0.1475, "heightM": null, "queries": ["Grosvenor Bridge railway London"] },
+    { "id": "battersea-power-station", "name": "Battersea Power Station", "stage": 5, "lat": 51.4819, "lon": -0.1445, "heightM": null, "queries": ["Battersea Power Station 2023", "Battersea Power Station Christmas", "Battersea Power Station from train"] }
+  ]
+}

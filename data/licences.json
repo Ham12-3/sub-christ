@@ -1,0 +1,764 @@
+{
+  "note": "One entry for every file that ships from public/. npm run verify fails if one is missing.",
+  "files": {
+    "models/runner.glb": {
+      "source": "Microsoft Rocketbox Male_Adult_04 with the m_run_fast_02 and m_run_stop recordings. Clothing recoloured and lettering removed; scarf, backpack, jump, slide, stumble and fall added by tools/blender/runner.py",
+      "author": "Microsoft Corporation (Rocketbox Avatar Library); additions made for this project",
+      "licence": "MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Runner based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "data/stage6.json": {
+      "source": "OpenStreetMap (track, buildings, bridges, river) and Environment Agency LIDAR Composite 1 m (heights), processed by tools/geo/build_stage6.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "data/stage6-city.bin": {
+      "source": "OpenStreetMap (building outlines and heights, river, platforms) and Environment Agency LIDAR Composite 1 m (ground and roof heights), processed by tools/geo/build_stage6.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "models/train.bin": {
+      "source": "Train modelled for this project by tools/blender/train.py (gzipped glb). Seated and standing passengers are Rocketbox Male_Adult_04, simplified and recoloured",
+      "author": "Made for this project; passengers by Microsoft Corporation (Rocketbox Avatar Library)",
+      "licence": "own work; passengers MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Train passengers based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "models/train-crossline.bin": {
+      "source": "Driving car of the Elizabeth line train, modelled for this project by tools/blender/train.py --cross (gzipped glb). Passengers are Rocketbox Male_Adult_04, simplified and recoloured",
+      "author": "Made for this project; passengers by Microsoft Corporation (Rocketbox Avatar Library)",
+      "licence": "own work; passengers MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Train passengers based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "models/props.bin": {
+      "source": "Barriers, ramp and pick-ups modelled for this project by tools/blender/props.py (gzipped glb). Sign lettering uses the typeface that comes with Blender",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/blender/props.py"
+    },
+    "textures/train/paint.webp": {
+      "source": "Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/train/rough.webp": {
+      "source": "Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/brick_wall_09/diff.webp": {
+      "source": "Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/brick_wall_09/nor.webp": {
+      "source": "Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/brick_wall_09/arm.webp": {
+      "source": "Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/brick_wall_006/diff.webp": {
+      "source": "Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/brick_wall_006/nor.webp": {
+      "source": "Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/brick_wall_006/arm.webp": {
+      "source": "Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/gravel_stones/diff.webp": {
+      "source": "Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/gravel_stones/nor.webp": {
+      "source": "Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/gravel_stones/arm.webp": {
+      "source": "Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/gravel_floor_03/diff.webp": {
+      "source": "Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/gravel_floor_03/nor.webp": {
+      "source": "Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/gravel_floor_03/arm.webp": {
+      "source": "Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/weathered_planks/diff.webp": {
+      "source": "Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/weathered_planks/nor.webp": {
+      "source": "Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/weathered_planks/arm.webp": {
+      "source": "Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/concrete_floor_worn_02/diff.webp": {
+      "source": "Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/concrete_floor_worn_02/nor.webp": {
+      "source": "Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/concrete_floor_worn_02/arm.webp": {
+      "source": "Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/rusty_metal_04/diff.webp": {
+      "source": "Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/rusty_metal_04/nor.webp": {
+      "source": "Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/rusty_metal_04/arm.webp": {
+      "source": "Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/asphalt_04/diff.webp": {
+      "source": "Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/asphalt_04/nor.webp": {
+      "source": "Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/asphalt_04/arm.webp": {
+      "source": "Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/precast_stone_paving/diff.webp": {
+      "source": "Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/precast_stone_paving/nor.webp": {
+      "source": "Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/precast_stone_paving/arm.webp": {
+      "source": "Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "models/crowd.bin": {
+      "source": "Rocketbox Male_Adult_04, posed standing, dressed in coats and hats and simplified by tools/blender/crowd.py",
+      "author": "Microsoft Corporation (Rocketbox Avatar Library); additions made for this project",
+      "licence": "MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Bystanders based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "models/crowd-l.bin": {
+      "source": "Rocketbox Male_Adult_04, posed standing, dressed in coats and hats and simplified by tools/blender/crowd.py (LIGHT=1, for the Low setting)",
+      "author": "Microsoft Corporation (Rocketbox Avatar Library); additions made for this project",
+      "licence": "MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Bystanders based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "textures/m/asphalt_04/arm.webp": {
+      "source": "Smaller copy of textures/asphalt_04/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/m/asphalt_04/nor.webp": {
+      "source": "Smaller copy of textures/asphalt_04/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/m/asphalt_04/diff.webp": {
+      "source": "Smaller copy of textures/asphalt_04/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_09/arm.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_09/nor.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_09/diff.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/m/concrete_floor_worn_02/arm.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/concrete_floor_worn_02/nor.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/concrete_floor_worn_02/diff.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_stones/arm.webp": {
+      "source": "Smaller copy of textures/gravel_stones/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_stones/nor.webp": {
+      "source": "Smaller copy of textures/gravel_stones/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_stones/diff.webp": {
+      "source": "Smaller copy of textures/gravel_stones/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/weathered_planks/arm.webp": {
+      "source": "Smaller copy of textures/weathered_planks/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/weathered_planks/nor.webp": {
+      "source": "Smaller copy of textures/weathered_planks/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/weathered_planks/diff.webp": {
+      "source": "Smaller copy of textures/weathered_planks/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_floor_03/arm.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_floor_03/nor.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/m/gravel_floor_03/diff.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/m/rusty_metal_04/arm.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/rusty_metal_04/nor.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/rusty_metal_04/diff.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/m/precast_stone_paving/arm.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/precast_stone_paving/nor.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/precast_stone_paving/diff.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_006/arm.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_006/nor.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/m/brick_wall_006/diff.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/l/asphalt_04/arm.webp": {
+      "source": "Smaller copy of textures/asphalt_04/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/l/asphalt_04/nor.webp": {
+      "source": "Smaller copy of textures/asphalt_04/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/l/asphalt_04/diff.webp": {
+      "source": "Smaller copy of textures/asphalt_04/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"asphalt_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/asphalt_04",
+      "credit": "asphalt_04 by Jenelle van Heerden, Sergej Majboroda, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_09/arm.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_09/nor.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_09/diff.webp": {
+      "source": "Smaller copy of textures/brick_wall_09/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_09\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Rob Tuytel, Matterfield (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_09",
+      "credit": "brick_wall_09 by Rob Tuytel, Matterfield, Poly Haven (CC0)"
+    },
+    "textures/l/concrete_floor_worn_02/arm.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/concrete_floor_worn_02/nor.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/concrete_floor_worn_02/diff.webp": {
+      "source": "Smaller copy of textures/concrete_floor_worn_02/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"concrete_floor_worn_02\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/concrete_floor_worn_02",
+      "credit": "concrete_floor_worn_02 by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_stones/arm.webp": {
+      "source": "Smaller copy of textures/gravel_stones/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_stones/nor.webp": {
+      "source": "Smaller copy of textures/gravel_stones/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_stones/diff.webp": {
+      "source": "Smaller copy of textures/gravel_stones/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_stones\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_stones",
+      "credit": "gravel_stones by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/weathered_planks/arm.webp": {
+      "source": "Smaller copy of textures/weathered_planks/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/weathered_planks/nor.webp": {
+      "source": "Smaller copy of textures/weathered_planks/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/weathered_planks/diff.webp": {
+      "source": "Smaller copy of textures/weathered_planks/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"weathered_planks\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/weathered_planks",
+      "credit": "weathered_planks by Dario Barresi, Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_floor_03/arm.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_floor_03/nor.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/l/gravel_floor_03/diff.webp": {
+      "source": "Smaller copy of textures/gravel_floor_03/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"gravel_floor_03\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Charlotte Baglioni (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/gravel_floor_03",
+      "credit": "gravel_floor_03 by Charlotte Baglioni, Poly Haven (CC0)"
+    },
+    "textures/l/train/rough.webp": {
+      "source": "Smaller copy of textures/train/rough.webp made by tools/build_texture_sizes.py. Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/train/paint.webp": {
+      "source": "Smaller copy of textures/train/paint.webp made by tools/build_texture_sizes.py. Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/rusty_metal_04/arm.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/rusty_metal_04/nor.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/rusty_metal_04/diff.webp": {
+      "source": "Smaller copy of textures/rusty_metal_04/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"rusty_metal_04\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/rusty_metal_04",
+      "credit": "rusty_metal_04 by Amal Kumar, Poly Haven (CC0)"
+    },
+    "textures/l/precast_stone_paving/arm.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/precast_stone_paving/nor.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/precast_stone_paving/diff.webp": {
+      "source": "Smaller copy of textures/precast_stone_paving/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"precast_stone_paving\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Dimitrios Savva (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/precast_stone_paving",
+      "credit": "precast_stone_paving by Dimitrios Savva, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_006/arm.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/arm.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_006/nor.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/nor.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "textures/l/brick_wall_006/diff.webp": {
+      "source": "Smaller copy of textures/brick_wall_006/diff.webp made by tools/build_texture_sizes.py. Poly Haven surface \"brick_wall_006\" (2k), resized and packed by tools/build_textures.py",
+      "author": "Jan Burghardt (Poly Haven)",
+      "licence": "CC0 1.0",
+      "link": "https://polyhaven.com/a/brick_wall_006",
+      "credit": "brick_wall_006 by Jan Burghardt, Poly Haven (CC0)"
+    },
+    "models/runner-l.glb": {
+      "source": "Smaller copy of models/runner.glb made by tools/build_texture_sizes.py. Microsoft Rocketbox Male_Adult_04 with the m_run_fast_02 and m_run_stop recordings. Clothing recoloured and lettering removed; scarf, backpack, jump, slide, stumble and fall added by tools/blender/runner.py",
+      "author": "Microsoft Corporation (Rocketbox Avatar Library); additions made for this project",
+      "licence": "MIT",
+      "link": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "credit": "Runner based on the Microsoft Rocketbox Avatar Library. Copyright (c) Microsoft Corporation. MIT licence."
+    },
+    "data/stage2.json": {
+      "source": "OpenStreetMap (track, platforms, buildings) and Environment Agency LIDAR Composite 1 m (heights), processed by tools/geo/build_stage2.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "data/stage4.json": {
+      "source": "OpenStreetMap (track, buildings) and Environment Agency LIDAR Composite 1 m (heights), processed by tools/geo/build_stage4.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "data/stage2-city.bin": {
+      "source": "OpenStreetMap (building outlines and heights) and Environment Agency LIDAR Composite 1 m (ground and roof heights), processed by tools/geo/build_stage2.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "data/stage4-city.bin": {
+      "source": "OpenStreetMap (building outlines and heights) and Environment Agency LIDAR Composite 1 m (ground and roof heights), processed by tools/geo/build_stage4.py",
+      "author": "OpenStreetMap contributors; Environment Agency",
+      "licence": "ODbL 1.0 (OpenStreetMap); OGL v3.0 (Environment Agency)",
+      "link": "https://www.openstreetmap.org/copyright",
+      "links": [
+        "https://www.openstreetmap.org/copyright",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "credit": "© OpenStreetMap contributors. © Environment Agency copyright and/or database right. All rights reserved."
+    },
+    "textures/train-metro/paint.webp": {
+      "source": "Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/train-metro/rough.webp": {
+      "source": "Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/train-metro/paint.webp": {
+      "source": "Smaller copy of textures/train/paint.webp made by tools/build_texture_sizes.py. Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/train-metro/rough.webp": {
+      "source": "Smaller copy of textures/train/rough.webp made by tools/build_texture_sizes.py. Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/train-crossline/paint.webp": {
+      "source": "Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/train-crossline/rough.webp": {
+      "source": "Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/train-crossline/paint.webp": {
+      "source": "Smaller copy of textures/train/paint.webp made by tools/build_texture_sizes.py. Livery painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "textures/l/train-crossline/rough.webp": {
+      "source": "Smaller copy of textures/train/rough.webp made by tools/build_texture_sizes.py. Gloss and lit windows painted for this project by tools/build_train_paint.py; invented operator",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "tools/build_train_paint.py"
+    },
+    "credits.txt": {
+      "source": "Credits written for this project",
+      "author": "Made for this project",
+      "licence": "own work",
+      "link": "public/credits.txt"
+    }
+  }
+}

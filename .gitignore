@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+# Rebuild with tools/geo/fetch-lidar.sh (about 90 MB)
+data/lidar/*.tif
+# Working captures
+shots/film/
+shots/stress/
+# Original downloads. Rebuild with: node tools/fetch-assets.mjs
+assets-src/
+# Reference photos belong to their authors. Fetch with: node tools/fetch-refs.mjs
+refs/**/*.jpg
+refs/**/*.jpeg
+refs/**/*.png
+# Test pictures and recordings. Rebuild with: npm run shots
+shots/
